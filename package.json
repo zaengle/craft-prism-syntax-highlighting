@@ -7,10 +7,10 @@
     "@babel/core": "^7.10.2",
     "@babel/preset-env": "^7.10.2",
     "babel-loader": "^8.1.0",
-    "copy-webpack-plugin": "^5.1.1",
+    "copy-webpack-plugin": "^14.0.0",
     "css-wrap": "^0.1.0",
     "uglifycss": "0.0.29",
-    "webpack": "^4.43.0",
+    "webpack": "^5.107.2",
     "webpack-cli": "^3.3.11"
   },
   "scripts": {
