@@ -4,7 +4,7 @@
   "description": "Adds a new field type that provides syntax highlighting capabilities using PrismJS.",
   "main": "index.js",
   "devDependencies": {
-    "@babel/core": "^7.10.2",
+    "@babel/core": "^7.29.6",
     "@babel/preset-env": "^7.10.2",
     "babel-loader": "^8.1.0",
     "copy-webpack-plugin": "^5.1.1",
